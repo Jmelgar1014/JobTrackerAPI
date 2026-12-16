@@ -37,7 +37,7 @@ namespace JobTrackerApi.Controllers
         }
 
         [HttpGet]
-        public async Task<ActionResult<ResponseMetaData<GetJobDto>>> GetAllJobs([FromQuery, Range(1,int.MaxValue)] int page = 1, [FromQuery, Range(1, 60)] int pageSize = 20, [FromQuery, AllowedValues("applied", "interview", "rejected", "offer", null)] string? status = null, [FromQuery] string? companyName)
+        public async Task<ActionResult<ResponseMetaData<GetJobDto>>> GetAllJobs([FromQuery, Range(1,int.MaxValue)] int page = 1, [FromQuery, Range(1, 60)] int pageSize = 20, [FromQuery, AllowedValues("applied", "interview", "rejected", "offer", null)] string? status = null, [FromQuery] string? companyName = "")
         {
             return await _applicationsRepository.GetAllJobs(GetUserId(), page,pageSize, status, companyName);
         }
