@@ -43,13 +43,18 @@ public class ApplicationsRepository(AppDbContext dbContext, IMapper mapper) : IA
     return _mapper.Map<GetJobDto>(app);
   }
 
-  public async Task<ResponseMetaData<GetJobDto>>  GetAllJobs( string userId, int page, int pageSize, string? status)
+  public async Task<ResponseMetaData<GetJobDto>>  GetAllJobs( string userId, int page, int pageSize, string? status, string? companyName)
   {
     var query = _dbContext.Applications.Where(a => a.UserId == userId);
 
     if(!string.IsNullOrEmpty(status))
     {
       query = query.Where(a => a.Status == status);
+    }
+
+    if(!string.IsNullOrEmpty(companyName))
+    {
+      query = query.Where(j => EF.Functions.ILike(j.Company, $"%{companyName.Trim()}%"));
     }
 
     var items = await query.OrderByDescending(a => a.AppliedAt).ThenByDescending(a => a.Id).Skip((page -1) * pageSize).Take(pageSize).ToListAsync();

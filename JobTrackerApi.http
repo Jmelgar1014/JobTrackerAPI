@@ -41,3 +41,7 @@ Accept: application/json
 Authorization: Bearer {{AccessToken}}
 
 ###
+curl -s -X POST 'https://fxhcpoiumnmovddshfmu.supabase.co/auth/v1/token?grant_type=password' \
+  -H 'apikey: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImZ4aGNwb2l1bW5tb3ZkZHNoZm11Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NDg5NzkzNTYsImV4cCI6MjA2NDU1NTM1Nn0.He2Gh6Cu5bTetyTxL1cVMG09EEER7bl9PTUpjkZHSl4' \
+  -H 'Content-Type: application/json' \
+  -d '{"email":"jmelgar1014@gmail.com","password":"Mayra122119!"}'
