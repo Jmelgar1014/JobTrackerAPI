@@ -12,7 +12,7 @@ public interface IApplicationsRepository
 
   Task<bool> RemoveApplication(int Id, string userId);
 
-  Task<ResponseMetaData<GetJobDto>> GetAllJobs( string userId, int page, int pageSize, string? status, string? input);
+  Task<ResponseMetaData<GetJobDto>> GetAllJobs( string userId, int page, int pageSize, string? status, string? companyName);
 
   Task<GetJobDto> GetJob(string userId, int id);
 
