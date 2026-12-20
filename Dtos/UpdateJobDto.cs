@@ -1,3 +1,5 @@
+using System.ComponentModel.DataAnnotations;
+
 namespace JobTrackerApi.Dtos;
 
 public class UpdateJobDto
@@ -12,6 +14,9 @@ public class UpdateJobDto
   public DateTime? AppliedAt {get; set;}
 
   public string? Location {get;set;}
+
+  [Url]
+  public string? JobLink {get;set;}
 }
 
 

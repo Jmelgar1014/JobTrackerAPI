@@ -20,4 +20,6 @@ public class GetJobDto
   public required string Location {get; set;}
 
   public required DateTime AppliedAt { get; set; }
+
+  public string JobLink {get; set;} = string.Empty;
 }

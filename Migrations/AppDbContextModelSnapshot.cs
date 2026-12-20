@@ -41,6 +41,10 @@ namespace JobTrackerApi.Migrations
                         .IsRequired()
                         .HasColumnType("text");
 
+                    b.Property<string>("JobLnk")
+                        .IsRequired()
+                        .HasColumnType("text");
+
                     b.Property<string>("JobTitle")
                         .IsRequired()
                         .HasColumnType("text");

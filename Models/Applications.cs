@@ -25,4 +25,7 @@ public class Applications
   public required string Location {get; set;} 
 
   public DateTime AppliedAt { get; set; }
+
+  [Url]
+  public string JobLnk {get; set;} = string.Empty;
 }

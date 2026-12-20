@@ -1,4 +1,5 @@
 using System;
+using System.ComponentModel.DataAnnotations;
 using JobTrackerApi.Models;
 
 namespace JobTrackerApi.Dtos;
@@ -19,4 +20,7 @@ public class InsertJobDto
   public required string Location {get;set; }
 
   public DateTime AppliedAt { get; set; }
+
+  [Url]
+  public string JobLink {get;set;} = string.Empty;
 }
