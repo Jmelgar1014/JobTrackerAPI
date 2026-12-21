@@ -21,6 +21,5 @@ public class InsertJobDto
 
   public DateTime AppliedAt { get; set; }
 
-  [Url]
-  public string JobLink {get;set;} = string.Empty;
+  public string? JobLink {get;set;}
 }

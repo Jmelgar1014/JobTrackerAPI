@@ -15,7 +15,6 @@ public class UpdateJobDto
 
   public string? Location {get;set;}
 
-  [Url]
   public string? JobLink {get;set;}
 }
 

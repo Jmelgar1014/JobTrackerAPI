@@ -26,6 +26,5 @@ public class Applications
 
   public DateTime AppliedAt { get; set; }
 
-  [Url]
-  public string JobLnk {get; set;} = string.Empty;
+  public string? JobLink {get; set;}
 }
