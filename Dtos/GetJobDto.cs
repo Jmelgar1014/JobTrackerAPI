@@ -21,5 +21,5 @@ public class GetJobDto
 
   public required DateTime AppliedAt { get; set; }
 
-  public string JobLink {get; set;} = string.Empty;
+  public string? JobLink {get; set;}
 }
